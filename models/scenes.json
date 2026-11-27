@@ -113,6 +113,10 @@
     "dir": "gemini/4-hydrogen"
   },
   {
+    "name": "Gemini 4 Neon",
+    "dir": "gemini/4-neon"
+  },
+  {
     "name": "Grok 4.7",
     "dir": "grok/4.7"
   },
