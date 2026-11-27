@@ -110,6 +110,10 @@ window.SCENES = [
     "dir": "gemini/4-argon"
   },
   {
+    "name": "Gemini 4 Hydrogen",
+    "dir": "gemini/4-hydrogen"
+  },
+  {
     "name": "Grok 4.7",
     "dir": "grok/4.7"
   },
