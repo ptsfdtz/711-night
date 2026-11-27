@@ -106,6 +106,10 @@ window.SCENES = [
     "dir": "gemini/3.8-flash"
   },
   {
+    "name": "Gemini 4 Argon",
+    "dir": "gemini/4-argon"
+  },
+  {
     "name": "Grok 4.7",
     "dir": "grok/4.7"
   },
