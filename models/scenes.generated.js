@@ -70,6 +70,16 @@ window.SCENES = [
     "dir": "qwen/3.8-max"
   },
   {
+    "name": "Qwen4 Max",
+    "dir": "qwen/4-max",
+    "note": "Made by Qwen4 Max；默认思考强度"
+  },
+  {
+    "name": "Qwen4 35B-A3B Q4_K_M · Ollama",
+    "dir": "qwen/4-35b-a3b-q4-k-m-ollama",
+    "note": "模型：qwen4:35b-a3b-q4_K_M · Ollama；思考强度：high"
+  },
+  {
     "name": "MiMo V2.6 Flash",
     "dir": "mimo/v2.6-flash"
   },
